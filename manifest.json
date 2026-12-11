@@ -1,0 +1,1 @@
+{"name": "manifest", "short_name": "manifest", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#f9dce9", "theme_color": "#f9dce9", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
